@@ -1,0 +1,10 @@
+{
+  "semverGroups": [
+    {
+      "label": "pin all ranges",
+      "range": "",
+      "packages": ["**"],
+      "dependencies": ["**"]
+    }
+  ]
+}

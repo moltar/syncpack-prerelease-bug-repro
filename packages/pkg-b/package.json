@@ -1,0 +1,8 @@
+{
+  "name": "pkg-b",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260117.1",
+    "lodash": "^4.17.21"
+  }
+}
